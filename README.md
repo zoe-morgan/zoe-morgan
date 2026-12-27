@@ -8,7 +8,7 @@ I'm interested in software development, embedded systems, software quality assur
 
 ---
 
-## 🎓 Education
+## Education
 
 **Johns Hopkins University** | Baltimore, MD  
 Bachelor of Science, Double Major in Computer and Electrical Engineering  
@@ -26,7 +26,7 @@ High School Diploma with Honors | June 2026
 
 ---
 
-## 💻 Technical Skills
+## Technical Skills
 
 **Programming Languages**
 - Python
@@ -52,7 +52,7 @@ High School Diploma with Honors | June 2026
 
 ---
 
-## 💼 Professional Experience
+## Professional Experience
 
 ### Software QA & Data Analytics Intern
 **Epic Technologies** | June 2026 – August 2026
@@ -64,7 +64,7 @@ High School Diploma with Honors | June 2026
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### Halloween Rube Goldberg Machine
 **First-Year Design Cornerstone**  
@@ -80,7 +80,7 @@ High School Diploma with Honors | June 2026
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - Software development and programming
 - Computer and electrical engineering applications
@@ -89,7 +89,7 @@ High School Diploma with Honors | June 2026
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 - **LinkedIn:** [Zoe Morgan](https://www.linkedin.com/in/zoe-morgan-03b53934a)
 - **GitHub:** [zoe-morgan](https://github.com/zoe-morgan)
