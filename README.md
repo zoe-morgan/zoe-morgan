@@ -5,12 +5,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/zoe-morgan-03b53934a"><img src="https://img.shields.io/badge/LinkedIn-68ACE5?style=for-the-badge&logo=linkedin&logoColor=002D72&labelColor=68ACE5&color=68ACE5" alt="LinkedIn"></a>
   <a href="mailto:zo3morg4n@gmail.com"><img src="https://img.shields.io/badge/Email-68ACE5?style=for-the-badge&logo=gmail&logoColor=002D72" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Portfolio-coming_soon-002D72?style=for-the-badge&labelColor=68ACE5" alt="Portfolio coming soon">
+  <a href="https://zoe-morgan.github.io"><img src="https://img.shields.io/badge/Portfolio-zoe--morgan.github.io-002D72?style=for-the-badge&labelColor=68ACE5" alt="Portfolio: zoe-morgan.github.io"></a>
 </p>
 
 ## About
 
 I'm a first-year engineering student at Johns Hopkins University, originally from Kingston, Jamaica, pursuing a double major in Computer and Electrical Engineering. I'm interested in projects where hardware and software meet: I've written 100+ software test cases and built R Shiny dashboards as a QA and data intern, and I program Arduino circuits for design projects.
+
+I'm looking for a **Summer 2027 internship** in software, data, or embedded systems. See more on my portfolio: **[zoe-morgan.github.io](https://zoe-morgan.github.io)**
 
 ## Featured Projects
 
