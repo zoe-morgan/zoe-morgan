@@ -12,8 +12,6 @@
 
 I'm a first-year engineering student at Johns Hopkins University, originally from Kingston, Jamaica, pursuing a double major in Computer and Electrical Engineering. I'm interested in projects where hardware and software meet: I've written 100+ software test cases and built R Shiny dashboards as a QA and data intern, and I program Arduino circuits for design projects.
 
-I'm looking for a **Summer 2027 internship** in software, data, or embedded systems. See more on my portfolio: **[zoe-morgan.github.io](https://zoe-morgan.github.io)**
-
 ## Featured Projects
 
 <table>
